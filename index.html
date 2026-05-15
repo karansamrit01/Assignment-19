@@ -4,9 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+    body {
+    background-image: linear-gradient(to right, #74ebd5 0%, #9face6 100%);
+        min-height: 100vh;
+    }
+
+    .heading {
+        text-align: center;
+    }
+
+    .container {
+        border: 3px solid black;
+        height: 300px;
+        width: 250px;
+        text-align: center;
+        background-color: aqua;
+        align-items: center;
+        margin: 20px auto;
+    }
+
+    .imgs {
+        height: 200px;
+        align-items: center;
+        margin: 20px auto;
+    }
+</style>
 </head>
-<body>
-    <h1>Bulb Toggler</h1>
+
+<body><h1 class="heading">Bulb Toggler</h1>
     <div class="container">
         <img src="./bulb-off.png" class="imgs"/>
         <button class="btn">Toggle</button>
