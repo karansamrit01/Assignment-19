@@ -12,8 +12,9 @@
             align-items: center;
             height: 100vh;
             background: linear-gradient(-225deg, #9EFBD3 0%, #57E9F2 48%, #45D4FB 100%);
-        } 
-       .pass-container {
+        }
+
+        .pass-container {
             width: fit-content;
             display: flex;
             align-items: center;
@@ -21,7 +22,7 @@
             padding: 5px 10px;
             border-radius: 15px;
             background: white;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
             transition: 0.3s;
         }
 
@@ -49,7 +50,21 @@
         <input type="password" class="pass" id="pass" />
         <img src="hide.png" class="img" id="toggle" onclick="toggle()" />
     </div>
-   
+
+    <script>
+        const passElement = document.getElementById("pass");
+        const toggleElement = document.getElementById("toggle");
+
+        function toggle() {
+            if (passElement.type == "password") {
+                passElement.type = "text";
+                toggleElement.src = "view.png"
+            } else {
+                passElement.type = "password";
+                toggleElement.src = "hide.png"
+            }
+        }
+    </script>
 </body>
 
 </html>
