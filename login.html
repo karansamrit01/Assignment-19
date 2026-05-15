@@ -6,13 +6,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(-225deg, #9EFBD3 0%, #57E9F2 48%, #45D4FB 100%);
+        } 
        .pass-container {
             width: fit-content;
             display: flex;
             align-items: center;
-            border: 2px solid black;
-            padding: 0px 5px;
-            border-radius: 10px;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 15px;
+            background: white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+        .pass-container.hover {
+            transform: scale(1.05);
         }
 
         .pass {
@@ -20,6 +34,7 @@
             outline: none;
             padding: 10px;
             font-size: 16px;
+            border-radius: 10px;
         }
 
         .img {
