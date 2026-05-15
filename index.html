@@ -1,54 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
-    body {
-    background-image: linear-gradient(to right, #74ebd5 0%, #9face6 100%);
-        min-height: 100vh;
-    }
+        body {
+            background-image: linear-gradient(to right, #74ebd5 0%, #9face6 100%);
+            min-height: 100vh;
+        }
 
-    .heading {
-        text-align: center;
-    }
+        .heading {
+            text-align: center;
+        }
 
-    .container {
-        border: 1px solid black;
-        height: 300px;
-        width: fit-content;
-      border-radius: 15px;
-       background-color: white;
-      margin: 20px auto;
-    text-align: center;
-    padding: 20px;
-    }
+        .container {
+            
+            height: 300px;
+            width: fit-content;
+            border-radius: 15px;
+            background-color: white;
+            margin: 20px auto;
+            text-align: center;
+            padding: 20px;
+            transition: 0.3s;
+        }
 
-    .imgs {
-        height: 200px;
-       margin: 20px auto;
-       display: block;
-       
-    }
+        .imgs {
+            height: 200px;
+            margin: 20px auto;
+            display: block;
 
-    .btn {
-        border: none;
-        border-radius: 40px;
-        cursor: pointer;
-        min-width: 70px;
-        padding: 8px 20px;
-        background-color: black;
-        color: white;
-    }
+        }
 
-</style>
+        .btn {
+            margin-top: 12px;
+            border: none;
+            border-radius: 40px;
+            cursor: pointer;
+            min-width: 70px;
+            padding: 8px 20px;
+            background-color: black;
+            color: white;
+        }
+    </style>
 </head>
 
-<body><h1 class="heading">Bulb Toggler</h1>
+<body>
+    <h1 class="heading">Bulb Toggler</h1>
     <div class="container">
-        <img src="./bulb-off.png" class="imgs"/>
-        <button class="btn">Toggle</button>
+        <img src="./bulb-off.png" class="imgs" id="bulb" />
+        <button class="btn" onclick="bulbToggler()">Toggle</button>
     </div>
+    <script>
+
+        const bulbElement = document.getElementById("bulb");
+
+        function bulbToggler() {
+
+            if (bulbElement.src.includes("bulb-on.png")) {
+                bulbElement.src = "bulb-off.png";
+            }
+            else {
+                bulbElement.src = "bulb-on.png";
+            }
+
+        }
+
+    </script>
+
 </body>
+
 </html>
